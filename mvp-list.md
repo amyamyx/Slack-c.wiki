@@ -1,20 +1,6 @@
-Feature 1
-* Adequate styling
-* Smooth, bug-free navigation__
-* Adequate and appropriate seeds to demonstrate the featu__re
-Feature 2
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-Feature 3
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-Feature 4
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-5. Feature 5: Live chat
-6. Feature 6: Channels
-7. Feature 7: Direct messages
-8. Feature 8: Team or multi-person DM
+1. Live chat
+2. Channels
+3. Direct messages
+4. Team or multi-person DM
+5. Bonus: Search Messages
+6. Bonus: Notifications
