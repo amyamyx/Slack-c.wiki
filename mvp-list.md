@@ -1,7 +1,7 @@
 1. Feature 1
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+__* Adequate styling
+__* Smooth, bug-free navigation__
+__* Adequate and appropriate seeds to demonstrate the featu__re
 2. Feature 2
 * Adequate styling
 * Smooth, bug-free navigation
