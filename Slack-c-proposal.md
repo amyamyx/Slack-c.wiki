@@ -4,5 +4,5 @@ Welcome to the Slack-c wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample state](sample-state)
-+ [Component hierarchy](component-hierarchy]
++ [Component hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
