@@ -15,6 +15,7 @@
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
 email | string | not null, unique true
+roles | string | 
 session_token | string | not null, unique true
 password_digest | string | not null
 
