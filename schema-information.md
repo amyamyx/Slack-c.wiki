@@ -3,8 +3,10 @@
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
+email | string | not null, unique true
+session_token | string | not null, unique true
+password_digest | string | not null
 
-description | string | 
 
 # teams
 
@@ -13,7 +15,7 @@ description | string |
 id | integer | not null, unique true
 name | string | not null, unique true
 
-#team_memberships
+# team_memberships
 The join table of teams and users
 
 | Column        | Data Type     | Details       |  
@@ -32,7 +34,7 @@ administrator_id | integer | not null
 team_id | integer | not null
 description | string | 
 
-#messages
+# messages
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
@@ -49,7 +51,7 @@ text | text | not null
 id | integer | not null, unique true
 team_id | integer | not null
 
-#direct_chat_membership
+# direct_chat_membership
 The join table of direct_chats and users
 
 | Column        | Data Type     | Details       |  
