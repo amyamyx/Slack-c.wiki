@@ -9,7 +9,7 @@
 ***
 
 ## **App View**
-![](https://image.ibb.co/cY7EAy/Screen_Shot_2018_05_30_at_9_22_40_PM.png)
+![](https://image.ibb.co/dD5Cxd/Screen_Shot_2018_05_30_at_11_13_46_PM.png)
 
 ***
 
