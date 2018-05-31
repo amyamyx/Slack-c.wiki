@@ -84,10 +84,14 @@
     }
   },
   ui: {
+    loading: true/false,
+    visibility: {
+       button: true/false
+    }
   },
   errors: {
+    login: ["Invalid email/password combination"]
   },
-  session: {
-  }
+  session: { id: 1 }
 }
 ```
