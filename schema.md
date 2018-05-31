@@ -74,7 +74,7 @@ direct_chat_id | integer | not null, foreign key(references direct_chat), indexe
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
-sender_id | integer | not null, foreign_key(references users)
+sender_id | integer | not null, foreign_key(references users), indexed
 chatroom_type | string | not null, inclusion: DM or channel
-chatroom_id | integer | not null, foreign_key(references direct_chats or channels)
+chatroom_id | integer | not null, foreign_key(references direct_chats or channels), indexed
 content | text | not null
