@@ -27,6 +27,7 @@ name | string | not null, unique true
 
 # team_memberships
 The join table of teams and users
+
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
@@ -43,7 +44,8 @@ team_id | integer | not null
 purpose | string | 
 
 # channel_membership
-The join table of channels and users
+ The join table of channels and users
+
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
@@ -59,6 +61,7 @@ team_id | integer | not null
 
 # direct_chat_memberships
 The join table of direct_chats and users
+
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
