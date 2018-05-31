@@ -57,23 +57,37 @@
         purpose: "Report bugs in this channel. Multiple heads are better than one.",
         channel_members: [1,2,3,9,10,11]
       },
-      7: {
-        id: 7,
-        name: "general",
-        creator_id: 3,
-        team_id: 3,
-        purpose: "For workspace-wide communication and announcements. All members are in this channel.",
-        channel_members: [1,2,3]
-      }
+        //...
     },
     direct_chats: {
+      1: {
+        id: 1,
+        team_id: 1,
+        direct_chat_memeber_ids: [2,4]
+      },
+      2: {
+        id: 2,
+        team_id: 1,
+        direct_chat_memeber_ids: [5,6,7,8]
+      },
+        //...
     },
     messages: {
+      1: {
+        id: 1,
+        sender_id: 4,
+        chatroom_type: "channel",
+        chatroom_id: 6,
+        content: "Bugs everywhere. HELP!"
+      },
+      //...
     }
   },
   ui: {
   },
-  error: {
+  errors: {
+  },
+  session: {
   }
 }
 ```
