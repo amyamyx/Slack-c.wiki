@@ -1,3 +1,4 @@
+```json
 {
   entities: {
     teams: {
@@ -65,3 +66,4 @@
         channel_members: [1,2,3]
 
     }
+```
