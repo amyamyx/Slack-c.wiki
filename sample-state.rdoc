@@ -80,7 +80,7 @@
         chatroom_id: 6,
         content: "Bugs everywhere. HELP!"
       },
-      //...
+        //...
     }
   },
   ui: {
