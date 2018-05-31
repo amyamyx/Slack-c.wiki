@@ -1,4 +1,4 @@
-```json
+```javascript
 {
   entities: {
     teams: {
@@ -64,6 +64,16 @@
         team_id: 3,
         purpose: "For workspace-wide communication and announcements. All members are in this channel.",
         channel_members: [1,2,3]
-
+      }
+    },
+    direct_chats: {
+    },
+    messages: {
     }
+  },
+  ui: {
+  },
+  error: {
+  }
+}
 ```
