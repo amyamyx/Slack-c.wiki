@@ -1,11 +1,11 @@
 # All Tables
 * users
 * teams
-* team_memberships
+* team_memberships (join table)
 * channels
-* channel_memberships
+* channel_memberships (join table)
 * direct_chats
-* direct_chat_memberships
+* direct_chat_memberships (join table)
 * messages
 
 ***
