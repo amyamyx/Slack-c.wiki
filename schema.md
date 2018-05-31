@@ -13,17 +13,17 @@
 # users
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
+id | integer | not null, primary key
 email | string | not null, unique true
 role | string | 
-session_token | string | not null, unique true
+session_token | string | not null, indexed, unique
 password_digest | string | not null
 
 
 # teams
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
+id | integer | not null, primary key
 name | string | not null, unique true
 
 # team_memberships
@@ -31,17 +31,17 @@ The join table of teams and users
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
-user_id | integer | not null
-team_id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key(references users), indexed
+team_id | integer | not null, foreign key(references teams), indexed
 
 # channels
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
+id | integer | not null, primary key
 name | string | not null, unique in team scope
-creator_id | integer | not null
-team_id | integer | not null
+creator_id | integer | not null, foreign key(references users), indexed
+team_id | integer | not null, foreign key(references teams), indexed
 purpose | string | 
 
 # channel_membership
@@ -49,32 +49,32 @@ purpose | string |
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
-user_id | integer | not null
-channel_id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key(references users), indexed, part of a unique combination index with channel_id
+channel_id | integer | not null, foreign key(references users), indexed, part of a unique combination index with user_id
 
 
 # direct_chats
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
-team_id | integer | not null
+id | integer | not null, primary key
+team_id | integer | not null, foreign key(references teams), indexed
 
 # direct_chat_memberships
 The join table of direct_chats and users
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
-id | integer | not null, unique true
-user_id | integer | not null
-direct_chat_id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key(references users), indexed, part of a unique combination index with direct_chat_id
+direct_chat_id | integer | not null, foreign key(references direct_chat), indexed, part of a unique combination index with user_id
 
 
 # messages
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
-sender_id | integer | not null
+sender_id | integer | not null, foreign_key(references users)
 chatroom_type | string | not null, inclusion: DM or channel
-chatroom_id | integer | not null
+chatroom_id | integer | not null, foreign_key(references direct_chats or channels)
 content | text | not null
