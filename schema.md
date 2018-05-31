@@ -75,6 +75,6 @@ direct_chat_id | integer | not null
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
 sender_id | integer | not null
-chat_room_type | string | not null, inclusion: DM or channel
-chat_room_id | integer | not null
-text | text | not null
+chatroom_type | string | not null, inclusion: DM or channel
+chatroom_id | integer | not null
+content | text | not null
