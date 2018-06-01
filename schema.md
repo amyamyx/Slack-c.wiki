@@ -8,8 +8,7 @@
 * direct_chat_memberships (join table)
 * channel_starring
 * direct_chat_starring
-* channel_messages
-* direct_chat_messages
+* messages (polymorphic)
 
 ***
 
@@ -91,19 +90,13 @@ direct_chat_id | integer | not null, foreign_key(references direct_chats), index
 
 
 
-# channel_messages
+# messages
+polymorphic associations
+
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
 sender_id | integer | not null, foreign_key(references users), indexed
-channel_id | integer | not null, foreign_key(references channels), indexed
-content | text | not null
-
-
-# direct_chat_messages
-| Column        | Data Type     | Details       |  
-| ------------- | ------------- | ------------- |
-id | integer | not null, unique true
-sender_id | integer | not null, foreign_key(references users), indexed
-direct_chat_id | integer | not null, foreign_key(references direct_chats), indexed
+chat_type | string | not null, inclusion of channels or direct_chats
+chat_id | integer | not null, foreign_key(references channels or direct_chats), indexed
 content | text | not null
