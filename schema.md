@@ -70,11 +70,19 @@ user_id | integer | not null, foreign key(references users), indexed, part of a 
 direct_chat_id | integer | not null, foreign key(references direct_chat), indexed, part of a unique combination index with user_id
 
 
-# messages
+# channel_messages
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
 sender_id | integer | not null, foreign_key(references users), indexed
-chatroom_type | string | not null, inclusion: DM or channel
-chatroom_id | integer | not null, foreign_key(references direct_chats or channels), indexed
+channel_id | integer | not null, foreign_key(references channels), indexed
+content | text | not null
+
+
+# direct_chat_messages
+| Column        | Data Type     | Details       |  
+| ------------- | ------------- | ------------- |
+id | integer | not null, unique true
+sender_id | integer | not null, foreign_key(references users), indexed
+direct_chat_id | integer | not null, foreign_key(references direct_chats), indexed
 content | text | not null
