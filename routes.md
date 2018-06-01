@@ -1,0 +1,3 @@
+# Routes
+## HTML
+* `GET /  StaticPagesController`
