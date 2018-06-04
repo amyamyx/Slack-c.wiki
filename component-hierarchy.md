@@ -17,7 +17,7 @@ Components:
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
-![](https://image.ibb.co/mkRMho/Screen_Shot_2018_06_04_at_2_53_39_AM.png)
+![](https://image.ibb.co/jOh2No/Screen_Shot_2018_06_04_at_3_02_24_AM.png)
 
 ## Sidebar
 Components: 
