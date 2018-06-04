@@ -1,5 +1,5 @@
 # All Tables
-* [users](#`users`)  
+* [users](## users)  
 * `teams`
 * `team_memberships` (join table)
 * `channels`
@@ -11,7 +11,7 @@
 
 ***
 
-# `users`
+## users
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
 id | integer | not null, primary key
