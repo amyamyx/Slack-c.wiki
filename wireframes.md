@@ -15,7 +15,7 @@
 ![](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
 
 ### **ChatBox**
-![](https://image.ibb.co/mexYv8/Screen_Shot_2018_06_04_at_1_09_42_AM.png)
+![](https://image.ibb.co/kusDTT/Screen_Shot_2018_06_04_at_2_09_19_AM.png)
 
 ***
 
