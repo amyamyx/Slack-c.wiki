@@ -1,31 +1,8 @@
 # Routes
 ## HTML
 * `GET /  StaticPagesController`
-## Frontend Routes
-* `/login`
-* `/signup`
-* `/users/:userId` - User Profile
-* `/teams/new`
-* `/teams/:teamId/channels` - Browse all channels in a team
-* `/channels/new`
-* `/messages/channel/:channelId`
-* `/messages/directChats/:directChatId`
-
-
+***
 ## API Endpoints
-* `[GET/POST] /login`
-* `/signup`
-* `/users/:userId`
-* `/teams`
-* `/teams/new`
-* `/teams/:teamId/channels`
-* `/channels/:channelId`
-* `/teams/:teamId/directChats`
-* `/directChats/:directChatId`
-* `/teams/:teamId/stars`
-* `/teams/:teamId`
-
-
 ### `users`
 * `POST  /api/users` - sign up
 * `GET   /api/users/:id` - user profile
@@ -58,3 +35,14 @@
 * `POST   /api/channels/:channel_id/stars` - star a channel
 * `POST   /api/direct_chats/:direct_chats_id/stars` - star a direct chat
 * `DELETE /api/stars/:id` - unstar a channel or direct chat
+
+***
+## Frontend Routes
+* `/login`
+* `/signup`
+* `/users/:userId` - User Profile
+* `/teams/new`
+* `/teams/:teamId/channels` - Browse all channels in a team
+* `/channels/new`
+* `/messages/channel/:channelId`
+* `/messages/directChats/:directChatId`
