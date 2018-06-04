@@ -50,8 +50,8 @@ purpose | string |
 ## `channel_membership`
  The join table of channels and users
 
-| Column           | Data Type        | Details          |  
-| ---------------- | ---------------- | ---------------- |
+| Column           | Data Type          | Details          |  
+| ---------------- | ------------------ | ---------------- |
 id | integer | not null, primary key
 user_id | integer | not null, foreign key(references users), indexed, part of a unique combo index with channel_id
 channel_id | integer | not null, foreign key(references users), indexed, part of a unique combo index with user_id
