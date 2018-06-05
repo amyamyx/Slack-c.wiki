@@ -31,7 +31,7 @@ Components:
 
 After logging in, users will be directed to # general channel. 
 
-* Route: `/channels/:channelId`
+* Route: `/#/channels/:channelId`
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
@@ -40,6 +40,7 @@ After logging in, users will be directed to # general channel.
 ![](https://image.ibb.co/jOh2No/Screen_Shot_2018_06_04_at_3_02_24_AM.png)
 
 ## Sidebar
+### `SidebarContainer`
 * `TeamIndexContainer`+ `TeamIndex` 
    * State: `teams`
    * Components:
@@ -64,9 +65,13 @@ After logging in, users will be directed to # general channel.
 ![](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
 
 ## Chatbox
-Components:
+* `ChatboxContainer`
+* Routes: `/#/channels/:channelId` and `/#/directs/:directId`
+*
 * `ChatboxHeader`
-* `MessageIndexContainer`
+   * State: `channels[:id]`, `directs[:id]`, `channelMembers[:id]`
+* `MessageIndexContainer` + `MessageIndex`
+   *
 * `MessageForm`
 * `MemberIndex`
 
