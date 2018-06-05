@@ -26,7 +26,9 @@ Slack-c, a Slack clone project, is a messaging application for effective team co
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Team or multi-person DM (06/15/2018, 1.5 days)
+### 6. Team (06/15/2018, 1.5 days)
+[todo]
+add description
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
