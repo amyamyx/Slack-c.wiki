@@ -12,7 +12,7 @@ Components:
 * `Header`
 * `WelcomeSection`
 
-![](https://image.ibb.co/mSCHxd/Screen_Shot_2018_05_30_at_10_15_37_PM.png)
+![](https://image.ibb.co/gFgJF8/Screen_Shot_2018_06_05_at_1_19_51_PM.png)
 
 
 ## MainPage
