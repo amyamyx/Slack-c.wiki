@@ -1,7 +1,7 @@
-### 1. New account creation, login, and guest/demo login
-### 2. A production README 
-(NB: check out the sample production README -- you'll write this later)
-### 3. Hosting on Heroku
+Slack-c, a Slack clone project, is a messaging application for effective team communication. Each team can have multiple channels for relevant topics, and members of a team can send private messages (direct messages) to single or multiple team members. A user can optionally 'star' a chat (channel or DM) to pin important or the most used chatrooms.
+
+### 1. Hosting on Heroku
+### 2. New account creation, login, and guest/demo login
 ### 4. Live chat
 * Adequate styling
 * Smooth, bug-free navigation
