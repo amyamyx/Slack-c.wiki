@@ -7,6 +7,7 @@
       * `MainPage`
           * `Sidebar`
           * `ChatBox`
+
 ## `WelcomePage`
 
 Users will be directed to WelcomePage if not logged in.
@@ -17,9 +18,8 @@ Components:
 * `BodyContainer`
 * `Footer`
   * `FooterNavbar` + `FooterTerms`
-
-
 ![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
+
 ## Session
 * `SessionFormContainer` + `SessionForm`
    * Route:`/#/login` and `/#/signup`
@@ -35,7 +35,7 @@ After logging in, users will be directed to # general channel.
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
-App view
+
 ![](https://image.ibb.co/gU2iv8/Screen_Shot_2018_06_04_at_1_07_49_AM.png)
 ![](https://image.ibb.co/jOh2No/Screen_Shot_2018_06_04_at_3_02_24_AM.png)
 
@@ -47,7 +47,7 @@ App view
          * State: `teams[:id]`
 
 * `SidebarHeader`
-   * State: teams[:id], users[:id] (retrieving team's name and username)
+   * State: `teams[:id]`, `users[:id]` (retrieving team's name and current user's username)
 
 * `ChannelIndexContainer` + `ChannelIndex`
    * State: `channels`
