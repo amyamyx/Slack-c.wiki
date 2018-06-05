@@ -86,11 +86,13 @@ After logging in, users will be directed to # general channel.
       * State: `channelMessages`, `directMessages`
       * Components:
          * `MessageIndexItem`
+            * State: `messages[:id]`
    * `MessageForm`
    * `MemberIndexContainer` + `MemberIndex`
-      * State: `ChannelMembers[:id]`, `directMembers[:id]`
+      * State: `ChannelMembers`, `directMembers`
       * Components:
          * `MemberIndexItem`
+            * State: `ChannelMembers[:id]`, `directMembers[:id]`
 
 ![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
 **Chatbox with `MemberIndex` expanded**
@@ -105,7 +107,7 @@ After logging in, users will be directed to # general channel.
 
 ***
 
-## Browse All Channels
+## Browse and Join Channels
 * `BrowseChannel`
 * Route: `/#/channels`
 * State: `channels`
@@ -114,12 +116,16 @@ After logging in, users will be directed to # general channel.
       * State: `channels`
       * Components:
          * `JoinableIndexItem`
-            * State: `channel[:id]`
+            * State: `channels[:id]`
    * `ChannelIndexContainer` + `ChannelIndex` (Reuse sidebar's components)
       * State: `channels`
       * Components:
          * `ChannelIndexItem`
-            * State: `channel[:id]`
+            * State: `channels[:id]`
    
 ![Browse channels](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
+
+***
+
+## 
 ![](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
