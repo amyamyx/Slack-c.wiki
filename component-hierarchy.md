@@ -13,7 +13,8 @@ Components:
 * `WelcomeSection`
 
 ![](https://image.ibb.co/hN6fdT/Screen_Shot_2018_06_05_at_2_51_03_PM.png)
-
+session form
+![](https://image.ibb.co/dKaWJT/Screen_Shot_2018_06_05_at_3_09_40_PM.png)
 
 ## MainPage
 * Route: `/users/:userId`
