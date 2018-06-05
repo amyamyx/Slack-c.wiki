@@ -95,7 +95,7 @@ After logging in, users will be directed to # general channel.
       * Components:
          * `MemberIndexItem`
 
-### Chatbox with `MemberIndex` expanded
+**Chatbox with `MemberIndex` expanded**
 ![memberlist](https://image.ibb.co/ifsQa8/Screen_Shot_2018_06_04_at_2_16_18_AM.png)
 
 ![](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
