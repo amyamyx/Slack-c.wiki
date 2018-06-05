@@ -1,6 +1,8 @@
 Welcome to the Slack-c wiki!
 
-[Live Demo]()
+# **Slack-c Design Documents**
+
+[Slack-c Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
