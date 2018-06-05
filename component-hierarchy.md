@@ -42,29 +42,29 @@ After logging in, users will be directed to # general channel.
 ## Sidebar
 ![sidebar](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
 ### `SidebarContainer`
-*State: `teams`, `channels`, `directs`, `directMembers`, `users[:id]`
+* State: `teams`, `channels`, `directs`, `directMembers`, `users[:id]`
 
-Components
-* `TeamIndexContainer`+ `TeamIndex` 
-   * State: `teams`
-   * Components:
-      * `TeamIndexItem`
-         * State: `teams[:id]`
+* Components: 
+   * `TeamIndexContainer`+ `TeamIndex` 
+      * State: `teams`
+      * Components:
+         * `TeamIndexItem`
+            * State: `teams[:id]`
 
-* `SidebarHeader`
-   * State: `teams[:id]`, `users[:id]` (retrieving team's name and current user's username)
+  * `SidebarHeader`
+     * State: `teams[:id]`, `users[:id]` (retrieving team's name and current user's username)
 
-* `ChannelIndexContainer` + `ChannelIndex`
-   * State: `channels`
-   * Components:
-      * `ChannelIndexItem`
-         * State: `channels[:id]` (retrieving channel's name)
+  * `ChannelIndexContainer` + `ChannelIndex`
+     * State: `channels`
+     * Components:
+        * `ChannelIndexItem`
+           * State: `channels[:id]` (retrieving channel's name)
 
-* `DirectIndexContainer` + `DirectIndex`
-   * State: `directs`
-   * Components:
-      * `DirectIndexItem`
-         * State: `directs[:id]`, `directs_members[:id]`
+  * `DirectIndexContainer` + `DirectIndex`
+     * State: `directs`
+     * Components:
+        * `DirectIndexItem`
+           * State: `directs[:id]`, `directs_members[:id]`
 
 
 
