@@ -84,12 +84,17 @@ After logging in, users will be directed to # general channel.
 * Routes: `/#/channels/:channelId` and `/#/directs/:directId`
 * State: `channels[:id]`, `directs[:id]`, `channelMembers`, `directMembers`
 * Components:
-* `ChatboxHeader`
-   * State: `channels[:id]`, `directs[:id]`, `channelMembers[:id]`
-* `MessageIndexContainer` + `MessageIndex`
-   *
-* `MessageForm`
-* `MemberIndex`
+   * `ChatboxHeader`
+   * `MessageIndexContainer` + `MessageIndex`
+      * State: `channelMessages`, `directMessages`
+      * Components:
+         * `MessageIndexItem`
+   * `MessageForm`
+   * `MemberIndexContainer` + `MemberIndex`
+      * State: `ChannelMembers[:id]`, `directMembers[:id]`
+      * Components:
+         * `MemberIndexItem`
+
 
 
 
