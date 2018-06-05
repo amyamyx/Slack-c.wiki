@@ -22,6 +22,8 @@ Slack-c, a Slack clone project, is a messaging application for effective team co
 ### 5. Direct messages (06/13/2018, 1.5 days)
 * Users can create direct messages
 * Users can delete a DM chatroom.
+[todo] add complete CRUD cycle
+
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
