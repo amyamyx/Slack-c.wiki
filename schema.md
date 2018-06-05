@@ -54,6 +54,7 @@ The joint table of teams and users
 `name` | string | not null, unique in team scope
 `creator_id` | integer | not null, foreign key, indexed
 `team_id` | integer | not null, foreign key, indexed
+`public` | boolean | not null, default true
 `purpose` | string | 
 * `creator_id` references `users`
 * `team_id` references `teams`
