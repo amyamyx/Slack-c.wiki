@@ -49,7 +49,8 @@ After logging in, users will be directed to # general channel.
 
 ## Sidebar
 ![sidebar](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
-*`SidebarContainer`
+
+* `SidebarContainer`
 * State: `teams`, `channels`, `directs`, `directMembers`, `users[:id]`
 * Components: 
    * `TeamIndexContainer`+ `TeamIndex` 
@@ -76,6 +77,9 @@ After logging in, users will be directed to # general channel.
 ***
 
 ## Chatbox
+
+![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
+
 * `ChatboxContainer`
 * Routes: `/#/channels/:channelId` and `/#/directs/:directId`
 * State: `channels[:id]`, `directs[:id]`, `channelMembers`, `directMembers`
@@ -87,7 +91,7 @@ After logging in, users will be directed to # general channel.
 * `MessageForm`
 * `MemberIndex`
 
-![](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
+
 
 ![](https://image.ibb.co/ifsQa8/Screen_Shot_2018_06_04_at_2_16_18_AM.png)
 
