@@ -15,14 +15,20 @@ Routes: `/#/home`
 Components:
 * `NavbarContainer`
 * `BodyContainer`
+* `Footer`
+  * `FooterNavbar` + `FooterTerms`
 
 
 ![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
-session form
+## Session
+* `SessionFormContainer` + `SessionForm`
+   * Route:`/#/login` and `/#/signup
+   * State: `errors.login` and `errors.signup`
+
 ![](https://image.ibb.co/dKaWJT/Screen_Shot_2018_06_05_at_3_09_40_PM.png)
 
 ## MainPage
-* Route: `/users/:userId`
+* Route: `/channels/:channelId`
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
