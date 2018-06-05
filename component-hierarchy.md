@@ -101,7 +101,25 @@ After logging in, users will be directed to # general channel.
 ## Create a New Channel
 * `ChannelFormContainer` + `ChannelForm`
 * Routes: `/#/channels/new`
-![](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
+![ChannelForm](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
 
-![](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
+***
+
+## Browse All Channels
+* `BrowseChannel`
+* Route: `/#/channels`
+* State: `channels`
+* Components:
+   * `JoinableIndexContainer` + `JoinableIndex`
+      * State: `channels`
+      * Components:
+         * `JoinableIndexItem`
+            * State: `channel[:id]`
+   * `ChannelIndexContainer` + `ChannelIndex` (Reuse sidebar's components)
+      * State: `channels`
+      * Components:
+         * `ChannelIndexItem`
+            * State: `channel[:id]`
+   
+![Browse channels](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
 ![](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
