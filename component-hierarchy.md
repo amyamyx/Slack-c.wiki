@@ -48,8 +48,6 @@ After logging in, users will be directed to # general channel.
 *** 
 
 ## Sidebar
-![sidebar](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
-
 * `SidebarContainer`
 * State: `teams`, `channels`, `directs`, `directMembers`, `users[:id]`
 * Components: 
@@ -74,12 +72,11 @@ After logging in, users will be directed to # general channel.
         * `DirectIndexItem`
            * State: `directs[:id]`, `directs_members[:id]`
 
+![sidebar](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
+
 ***
 
 ## Chatbox
-
-![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
-
 * `ChatboxContainer`
 * Routes: `/#/channels/:channelId` and `/#/directs/:directId`
 * State: `channels[:id]`, `directs[:id]`, `channelMembers`, `directMembers`
@@ -95,9 +92,15 @@ After logging in, users will be directed to # general channel.
       * Components:
          * `MemberIndexItem`
 
+![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
 **Chatbox with `MemberIndex` expanded**
 ![memberlist](https://image.ibb.co/ifsQa8/Screen_Shot_2018_06_04_at_2_16_18_AM.png)
+ 
+***
 
+## Create a New Channel
+* `ChannelFormContainer` + `ChannelForm`
+* Routes: `/#/channels/new`
 ![](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
 
 ![](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
