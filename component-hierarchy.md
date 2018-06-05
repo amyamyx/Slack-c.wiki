@@ -1,18 +1,23 @@
 # React Component Hierarchy with Wireframes
 
 ## App
-* Root
-   * App
-      * WelcomePage
-      * MainPage
-          * Sidebar
-          * ChatBox
-## WelcomePage
-Components:
-* `Header`
-* `WelcomeSection`
+* `Root`
+   * `App`
+      * `WelcomePage`
+      * `MainPage`
+          * `Sidebar`
+          * `ChatBox`
+## `WelcomePage`
 
-![](https://image.ibb.co/hN6fdT/Screen_Shot_2018_06_05_at_2_51_03_PM.png)
+Users will be directed to WelcomePage if not logged in.
+
+Routes: `/#/home`
+Components:
+* `NavbarContainer`
+* `BodyContainer`
+
+
+![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
 session form
 ![](https://image.ibb.co/dKaWJT/Screen_Shot_2018_06_05_at_3_09_40_PM.png)
 
