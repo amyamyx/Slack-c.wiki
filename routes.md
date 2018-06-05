@@ -19,17 +19,19 @@
 * `GET   /api/channels/:id` - channel information
 * `POST  /api/teams/:team_id/channels` - create a channel in a team
 * `PATCH /api/channels/:id` - update a channel
+* `GET   /api/channels/:channel_id/messages` - all messages in a channel
+* `POST  /api/channels/:channel_id/messages` - create a channel message
 
 ### `directs`
 * `GET   /api/teams/:team_id/directs` - all the direct chats in a team
 * `POST  /api/teams/:team_id/directs` - create a direct chat in a team
 * `DELETE /api/directs/:id` - delete a direct chat
-
-### `messages`
-* `GET   /api/channels/:channel_id/messages` - all messages in a channel
-* `POST  /api/channels/:channel_id/messages` - create a channel message
 * `GET   /api/directs/:direct_id/messages` - all messages in a direct chat
 * `POST  /api/directs/:direct_id/messages` - create a direct message
+
+
+### `messages`
+
 
 ### `stars`
 * `POST   /api/channels/:channel_id/stars` - star a channel
