@@ -134,6 +134,7 @@ polymorphic associations
   * `messageable_type` references `channels` or `directs`
   * `messageable_id` references `channels` or `directs`
   * `t.references :messageable, polymorphic: true, index: true`
+
 migrating a polymorphic table
 ![migrating a polymorphic table](https://image.ibb.co/eW6BiT/Screen_Shot_2018_06_05_at_4_20_40_AM.png)
 
@@ -145,7 +146,7 @@ migrating a polymorphic table
 `chat_type` | string | not null, inclusion of channels or directs
 `chat_id` | integer | not null, foreign_key, indexed
 * `user_id` references `users`
-* index on `[:user_id, :chat_type, :chat_id]`
+* index on `[:user_id, :chat_type, :chat_id], unique: true`
 * polymorphic
   * `chat_type` references `channels` or `directs`
   * `chat_id` references `channels` or `directs`
