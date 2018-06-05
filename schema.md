@@ -139,6 +139,10 @@ polymorphic associations
 migrating a polymorphic table
 ![migrating a polymorphic table](https://image.ibb.co/eW6BiT/Screen_Shot_2018_06_05_at_4_20_40_AM.png)
 
+
+
+
+[BONUS] Need to update
 ## `stars`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
