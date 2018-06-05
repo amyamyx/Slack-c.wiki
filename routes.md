@@ -3,6 +3,9 @@
 * `GET /  StaticPagesController`
 ***
 ## API Endpoints
+session
+POST /api/session - log in
+DELETE /api/session - log out
 ### `users`
 * `POST  /api/users` - sign up
 * `GET   /api/users/:id` - user profile
@@ -41,12 +44,13 @@
 * `DELETE /api/stars/:id` - unstar a channel or direct chat
 
 ***
+[todo] add description to each route
 ## Frontend Routes
 * `/login`
 * `/signup`
 * `/users/:userId` - user profile
 * `/teams/new`
-* `/teams/:teamId/channels` - all channel in a team
+* `/teams/:teamId/channels` - modal pops up to view all channel in a team
 * `/channels/new`
 * `/messages/channel/:channelId`
 * `/messages/directs/:directId`
