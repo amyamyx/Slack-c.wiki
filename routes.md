@@ -15,6 +15,7 @@
 * `PATCH /api/teams/:id` - update a team
 
 ### `channels`
+[todo] delete channel
 * `GET   /api/teams/:team_id/channels` - all the channels in a team
 * `GET   /api/channels/:id` - channel information
 * `POST  /api/teams/:team_id/channels` - create a channel in a team
@@ -23,11 +24,12 @@
 * `POST  /api/channels/:channel_id/messages` - create a channel message
 
 ### `directs`
-* `GET   /api/teams/:team_id/directs` - all the direct chats in a team
-* `POST  /api/teams/:team_id/directs` - create a direct chat in a team
+* `GET   /api/teams/:team_id/directs` - all the direct chats within a team
+* `POST  /api/teams/:team_id/directs` - create a direct chat within a team
 * `DELETE /api/directs/:id` - delete a direct chat
-* `GET   /api/directs/:direct_id/messages` - all messages in a direct chat
-* `POST  /api/directs/:direct_id/messages` - create a direct message
+[todo] add a visible //
+* `GET   /api/directs/:direct_id/messages` - retreive all messages in a direct chat
+* `POST  /api/directs/:direct_id/messages` - add a message to an existing direct chat
 
 
 ### `messages`
