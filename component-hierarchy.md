@@ -59,8 +59,6 @@ After logging in, users will be directed to # general channel.
             * State: `teams[:id]`
 
   * `SidebarHeader`
-     * State: `teams[:id]`, `users[:id]` (retrieving team's name and current user's username)
-
   * `ChannelIndexContainer` + `ChannelIndex`
      * State: `channels`
      * Components:
