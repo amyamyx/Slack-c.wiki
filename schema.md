@@ -1,92 +1,125 @@
-# All Tables
+# Database Schema
+### All Tables
 * `users` 
 * `teams`
-* `team_memberships` (join table)
+* `team_memberships` (joint table)
 * `channels`
-* `channel_memberships` (join table)
+* `channel_memberships` (joint table)
 * `directs`
-* `direct_memberships` (join table)
+* `direct_memberships` (joint table)
 * `messages` (polymorphic)
-* `stars` (polymorphic)
+* `stars` (polymorphic) 
 
 ***
 
 ## `users`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, primary key
-email | string | not null, unique true
-full_name | string | not null
-display_name | string | 
-session_token | string | not null, indexed, unique
-password_digest | string | not null
-role | string | 
-img_url | string | 
+`id` | integer | not null, primary key
+`email` | string | not null, indexed, unique
+`full_name` | string | not null
+`display_name` | string | 
+`session_token` | string | not null, indexed, unique
+`password_digest` | string | not null
+`role` | string | 
+`img_url` | string | 
+
+* index on `email`, `unique: true`
+* index on `session_token`, `unique: true`
 
 ## `teams`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, primary key
-name | string | not null, unique true
+`id` | integer | not null, primary key
+`name` | string | not null, unique true
 
 ## `team_memberships`
-The join table of teams and users
+The joint table of teams and users
 
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, primary key
-user_id | integer | not null, foreign key(references users), indexed
-team_id | integer | not null, foreign key(references teams), indexed
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key, indexed
+`team_id` | integer | not null, foreign key, indexed
+
+* `user_id` references `users`
+* `team_id` references `teams`
+* index on `[:team_id, :user_id], unique: true`
+* index on `user_id`
 
 ## `channels`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, primary key
-name | string | not null, unique in team scope
-creator_id | integer | not null, foreign key(references users), indexed
-team_id | integer | not null, foreign key(references teams), indexed
-purpose | string | 
+`id` | integer | not null, primary key
+`name` | string | not null, unique in team scope
+`creator_id` | integer | not null, foreign key, indexed
+`team_id` | integer | not null, foreign key, indexed
+`purpose` | string | 
+* `creator_id` references `users`
+* `team_id` references `teams`
+* index on `creator_id`
+* index on `team_id`
 
 ## `channel_membership`
- The join table of channels and users
+ The joint table of channels and users
 
 | Column           | Data Type          | Details          |  
 | ---------------- | ------------------ | ---------------- |
-id | integer | not null, primary key
-user_id | integer | not null, foreign key(references users), indexed, part of a unique combo index with channel_id
-channel_id | integer | not null, foreign key(references users), indexed, part of a unique combo index with user_id
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key, indexed
+`channel_id` | integer | not null, foreign key, indexed
 
+* `user_id` references `users`
+* `channel_id` references `channels`
+* index on `[:channel_id, :user_id], unique: true`
+* index on `user_id`
 
 ## `directs`
+Equivalent to direct messages in the real Slack. Named to avoid confusion with `messages` table
+
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, primary key
-team_id | integer | not null, foreign key(references teams), indexed
+`id` | integer | not null, primary key
+`team_id` | integer | not null, foreign key, indexed
+* `team_id` references `teams`
+* index on `team_id`
 
 ## `direct_memberships`
-The join table of direct_chats and users
+The joint table of direct_chats and users
 
 | Column           | Data Type         | Details          |  
 | ---------------- | ----------------- | ---------------- |
-id | integer | not null, primary key
-user_id | integer | not null, foreign key(references users), indexed, part of a unique combo index with direct_id
-direct_id | integer | not null, foreign key(references directs), indexed, part of a unique combo index with user_id
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key, indexed
+`direct_id` | integer | not null, foreign key, indexed
+
+* `user_id` references `users`
+* `direct_id` references `directs`
+* index on `[:direct_id, :user_id], unique: true`
+* index on `user_id`
 
 ## `messages`
 polymorphic associations
 
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, unique true
-sender_id | integer | not null, foreign_key(references users), indexed
-chat_type | string | not null, inclusion of channels or directs
-chat_id | integer | not null, foreign_key(references channels or directs), indexed
-content | text | not null
+`id` | integer | not null, primary key
+`sender_id` | integer | not null, foreign_key, indexed
+`messageable_type` | string | not null, indexed
+`messageable_id` | integer | not null, indexed
+`chat_id` | integer | not null, foreign_key, indexed
+`content` | text | not null
+`created_at` | datetime | not null
+* `sender_id` references `users`
+* `messageable_type` references `channels` or `directs`
+* `messageable_id` references `channels` or `directs`
+* index on `sender_id`
+* index on `[:messageable_type, :messageable_id]
 
 ## `stars`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-id | integer | not null, unique true
-user_id | integer | not null, foreign_key(references users), indexed
-chat_type | string | notnull, inclusion of channels or directs
-chat_id | integer | not null, foreign_key(references channels or directs), indexed
+`id` | integer | not null, primary key, unique true
+`user_id` | integer | not null, foreign_key(references users), indexed
+`chat_type` | string | not null, inclusion of channels or directs
+`chat_id` | integer | not null, foreign_key(references channels or directs), indexed
