@@ -36,3 +36,5 @@ add description
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Production README (06/15/2018, 0.5 days)
+
+bonus stars
