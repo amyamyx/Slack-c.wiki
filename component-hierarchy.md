@@ -22,27 +22,44 @@ Components:
 ![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
 ## Session
 * `SessionFormContainer` + `SessionForm`
-   * Route:`/#/login` and `/#/signup
+   * Route:`/#/login` and `/#/signup`
    * State: `errors.login` and `errors.signup`
 
 ![](https://image.ibb.co/dKaWJT/Screen_Shot_2018_06_05_at_3_09_40_PM.png)
 
 ## MainPage
+
+After logging in, users will be directed to # general channel. 
+
 * Route: `/channels/:channelId`
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
-
+App view
 ![](https://image.ibb.co/gU2iv8/Screen_Shot_2018_06_04_at_1_07_49_AM.png)
 ![](https://image.ibb.co/jOh2No/Screen_Shot_2018_06_04_at_3_02_24_AM.png)
 
 ## Sidebar
-Components: 
-* `TeamIndexContainer`
+* `TeamIndexContainer`+ `TeamIndex` 
+   * State: `teams`
+   * Components:
+      * `TeamIndexItem`
+         * State: `teams[:id]`
+
 * `SidebarHeader`
-* `StarredIndex`
-* `ChannelIndexContainer`
-* `DirectIndexContainer`
+   * State: teams[:id], users[:id] (retrieving team's name and username)
+
+* `ChannelIndexContainer` + `ChannelIndex`
+   * State: `channels`
+   * Components:
+      * `ChannelIndexItem`
+         * State: `channels[:id]` (retrieving channel's name)
+
+* `DirectIndexContainer` + `DirectIndex`
+   * State: `directs`
+   * Components:
+      * `DirectIndexItem`
+         * State: `directs[:id]`, `directs_members[:id]`
 
 ![](https://image.ibb.co/nLzwyT/Screen_Shot_2018_06_04_at_12_18_42_AM.png)
 
