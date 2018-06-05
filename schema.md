@@ -105,21 +105,48 @@ polymorphic associations
 | ---------------- | ---------------- | ---------------- |
 `id` | integer | not null, primary key
 `sender_id` | integer | not null, foreign_key, indexed
-`messageable_type` | string | not null, indexed
-`messageable_id` | integer | not null, indexed
-`chat_id` | integer | not null, foreign_key, indexed
+`chat_type` | string | not null, indexed
+`chat_id` | integer | not null, indexed
 `content` | text | not null
 `created_at` | datetime | not null
 * `sender_id` references `users`
-* `messageable_type` references `channels` or `directs`
-* `messageable_id` references `channels` or `directs`
 * index on `sender_id`
-* index on `[:messageable_type, :messageable_id]
+* polymorphic
+  * `chat_type` references `channels` or `directs`
+  * `chat_id` references `channels` or `directs`
+  * index on `[:chat_type, :chat_id]`
+
+# **OR**
+
+## `messages`
+polymorphic associations
+
+| Column           | Data Type        | Details          |  
+| ---------------- | ---------------- | ---------------- |
+`id` | integer | not null, primary key
+`sender_id` | integer | not null, foreign_key, indexed
+`messageable` | references | not null, polymorphic, indexed
+`content` | text | not null
+`created_at` | datetime | not null
+* `sender_id` references `users`
+* index on `sender_id`
+* polymorphic:
+  * `messageable_type` references `channels` or `directs`
+  * `messageable_id` references `channels` or `directs`
+  * `t.references :messageable, polymorphic: true, index: true`
+migrating a polymorphic table
+![migrating a polymorphic table](https://image.ibb.co/eW6BiT/Screen_Shot_2018_06_05_at_4_20_40_AM.png)
 
 ## `stars`
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
-`id` | integer | not null, primary key, unique true
-`user_id` | integer | not null, foreign_key(references users), indexed
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign_key, indexed
 `chat_type` | string | not null, inclusion of channels or directs
-`chat_id` | integer | not null, foreign_key(references channels or directs), indexed
+`chat_id` | integer | not null, foreign_key, indexed
+* `user_id` references `users`
+* index on `[:user_id, :chat_type, :chat_id]`
+* polymorphic
+  * `chat_type` references `channels` or `directs`
+  * `chat_id` references `channels` or `directs`
+  * index on `[:chat_type, :chat_id]`
