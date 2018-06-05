@@ -20,6 +20,7 @@ Components:
 * `BodyContainer`
 * `Footer`
   * `FooterNavbar` + `FooterTerms`
+
 ![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
 
 ***
@@ -95,7 +96,9 @@ After logging in, users will be directed to # general channel.
             * State: `ChannelMembers[:id]`, `directMembers[:id]`
 
 ![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
+
 **Chatbox with `MemberIndex` expanded**
+
 ![memberlist](https://image.ibb.co/ifsQa8/Screen_Shot_2018_06_04_at_2_16_18_AM.png)
  
 ***
@@ -103,6 +106,7 @@ After logging in, users will be directed to # general channel.
 ## Create a New Channel
 * `ChannelFormContainer` + `ChannelForm`
 * Routes: `/#/channels/new`
+
 ![ChannelForm](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
 
 ***
@@ -143,4 +147,5 @@ List existing conversations and all other members within the team to create a ne
       * Components:
          * `TeamMemberIndexItem`
             * State: `teamMembers[:id]`
+
 ![search DM](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
