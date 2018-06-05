@@ -48,7 +48,7 @@ After logging in, users will be directed to # general channel.
 *** 
 
 ## Sidebar
-* `SidebarContainer`
+* `SidebarContainer` + `Sidebar`
 * State: `teams`, `channels`, `directs`, `directMembers`, `users[:id]`
 * Components: 
    * `TeamIndexContainer`+ `TeamIndex` 
@@ -117,15 +117,30 @@ After logging in, users will be directed to # general channel.
       * Components:
          * `JoinableIndexItem`
             * State: `channels[:id]`
-   * `ChannelIndexContainer` + `ChannelIndex` (Reuse sidebar's components)
+   * `JoinedIndexContainer` + `JoinedIndex`
       * State: `channels`
       * Components:
-         * `ChannelIndexItem`
+         * `JoinedIndexItem`
             * State: `channels[:id]`
    
 ![Browse channels](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
 
 ***
 
-## 
-![](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
+## Search Existing or Create New Direct Conversations
+List existing conversations and all other members within the team to create a new conversation
+* `BrowseDirect`
+* Route: `/#/directs/new`
+* State: `directs`
+* Components:
+   * `ExistingDirectIndexContainer` + `ExistingDirectIndex`
+      * State: `directs`
+      * Compoents: 
+         * `ExistingDirectIndexItem`
+            * State: `directs[:id]
+   * `TeamMemberIndexContainer` + `TeamMemberIndex`
+      * State: `teamMembers`
+      * Components:
+         * `TeamMemberIndexItem`
+            * State: `teamMembers[:id]`
+![search DM](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
