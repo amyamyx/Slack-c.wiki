@@ -9,4 +9,3 @@ Welcome to the Slack-c wiki!
 + [Routes](routes)
 + [Sample state](sample-state)
 + [Component hierarchy with wireframes](component-hierarchy)
-+ [Wireframes](wireframes)
