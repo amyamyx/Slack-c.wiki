@@ -28,7 +28,7 @@
 | ---------------- | ---------------- | ---------------- |
 `id` | integer | not null, primary key
 `name` | string | not null, unique true
-`img_url | string |
+`img_url` | string |
 
 ## `team_memberships`
 The joint table of `teams` and `users`
