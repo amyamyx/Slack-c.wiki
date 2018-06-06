@@ -97,25 +97,6 @@ The joint table of `directs` and `users`
 * index on `[:direct_id, :user_id], unique: true`
 * index on `user_id`
 
-## `messages`
-polymorphic associations
-
-| Column           | Data Type        | Details          |  
-| ---------------- | ---------------- | ---------------- |
-`id` | integer | not null, primary key
-`sender_id` | integer | not null, foreign_key, indexed
-`chat_type` | string | not null, indexed
-`chat_id` | integer | not null, indexed
-`content` | text | not null
-`created_at` | datetime | not null
-* `sender_id` references `users`
-* index on `sender_id`
-* polymorphic
-  * `chat_type` references `channels` or `directs`
-  * `chat_id` references `channels` or `directs`
-  * index on `[:chat_type, :chat_id]`
-
-# **OR**
 
 ## `messages`
 polymorphic associations
