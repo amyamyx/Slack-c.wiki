@@ -46,11 +46,9 @@ DELETE /api/session - log out
 ***
 [todo] add description to each route
 ## Frontend Routes
+* `/home`
 * `/login`
 * `/signup`
-* `/users/:userId` - user profile
-* `/teams/new`
-* `/teams/:teamId/channels` - modal pops up to view all channel in a team
+* `/channels` - modal pops up to view all channel in a team
 * `/channels/new`
-* `/messages/channel/:channelId`
-* `/messages/directs/:directId`
+* `/directs/new`
