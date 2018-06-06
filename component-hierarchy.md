@@ -81,10 +81,10 @@ After logging in, users will be directed to # general channel.
 * Components:
    * `ChatboxHeader`
    * `MessageIndexContainer` + `MessageIndex`
-      * State: `channelMessages`, `directMessages`
+      * State: `channelMessages` or `directMessages`
       * Components:
          * `MessageIndexItem`
-            * State: `messages[:id]`
+            * State: `channelMessages[:id]` or `directMessages[:id]`
    * `MessageForm`
    * `MemberIndexContainer` + `MemberIndex`
       * State: `ChannelMembers`, `directMembers`
