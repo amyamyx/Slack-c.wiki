@@ -6,38 +6,37 @@
         id: 1,
         name: "Marketing",
         img_url: "imgbb/team1logo",
-        channelIds: [1,2,3]
-
+        channel_ids: [1,2,3]
       },
       2: {
         id: 2,
         name: "IT",
         img_url: "imgbb/team2logo",
-        channelIds: [4,5,6]
+        channel_ids: [4,5,6]
       }
     },
     channels: {
       1: {
         id: 1,
         name: "general",
-        creatorId: 2,
-        teamId: 1,
+        creator_id: 2,
+        team_id: 1,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       4: {
         id: 5,
         name: "general",
-        creatorId: 3,
-        teamId: 2,
+        creator_id: 3,
+        team_id: 2,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       6: {
         id: 6,
         name: "bugs",
-        creatorId: 3,
-        teamId: 2,
+        creator_id: 3,
+        team_id: 2,
         public: false,
         purpose: "Report bugs in this channel. Multiple heads are better than one."
     
@@ -46,41 +45,75 @@
     directs: {
       1: {
         id: 1,
-        teamId: 1
+        team_id: 1
       },
       2: {
         id: 2,
-        teamId: 1
+        team_id: 1
       }
     },
-    members: {
-      teams: {
-        1: [1,2,3,4,5,6,7,8],
-        2: [1,2,3,9,10,11],
-        3: [1,2,3]
+    TeamUser: {
+      1: {
+        teamId: 3,
+        userId: 2
       },
-      channels: {
-        1: [1,2,3,4,5,6,7,8],
-        2: [2,4,5,6],
+      2: {
+        teamId: 1,
+        userId: 1
       },
-      directs: {
-        1: [2,4], //personal DM
-        2: [5,6,7,8] //multi-personal DM
+      3: {
+      teamId: 2,
+      userId: 1
       }
     },
-    channelMessages: {
-      1: [1,2,6,7],
-      2: [5,12],
+    channelUser: {
+      1: {
+        channelId: 2,
+        userId: 1
+      },
+      2: {
+        channelId: 2,
+        userId: 4
+      }
     },
-    directMessages: {
-      1: [3,4],
-      2: [8,9,10,11],
+    directUser: {
+      1: {
+        directId: 3,
+        userId: 5
+      },
+      2: {
+        directId: 1,
+        userId: 1
+      }
+    },
+    channelMessageSender: {
+      1: {  //messageId
+        channelId: 2,
+        senderId: 1
+      },
+      2: {
+        channelId: 2,
+        senderId: 4
+      }
+    },
+    directMessage: {
+      4: { //messageId (non-duplicated with channelMessage)
+        directId: 3,
+        senderId: 5
+      },
+      7: {
+        directId: 1,
+        senderId: 1
+      }
     },
     messages: {
       1: {
-        id: 1,
-        senderId: 4,
+        messageId: 1,
         content: "Bugs everywhere. HELP!"
+      },
+      2: {
+        messageId: 2,
+        content: "I can help you."
       }
     },
     users: {
