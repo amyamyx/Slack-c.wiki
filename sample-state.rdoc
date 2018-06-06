@@ -5,38 +5,38 @@
       1: {
         id: 1,
         name: "Marketing",
-        img_url: "imgbb/team1logo",
-        channel_ids: [1,2,3]
+        imgUrl: "imgbb/team1logo",
+        channelIds: [1,2,3]
       },
       2: {
         id: 2,
         name: "IT",
-        img_url: "imgbb/team2logo",
-        channel_ids: [4,5,6]
+        imgUrl: "imgbb/team2logo",
+        channelIds: [4,5,6]
       }
     },
     channels: {
       1: {
         id: 1,
         name: "general",
-        creator_id: 2,
-        team_id: 1,
+        creatorId: 2,
+        teamId: 1,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       4: {
         id: 5,
         name: "general",
-        creator_id: 3,
-        team_id: 2,
+        creatorId: 3,
+        teamId: 2,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       6: {
         id: 6,
         name: "bugs",
-        creator_id: 3,
-        team_id: 2,
+        creatorId: 3,
+        teamId: 2,
         public: false,
         purpose: "Report bugs in this channel. Multiple heads are better than one."
     
@@ -45,11 +45,11 @@
     directs: {
       1: {
         id: 1,
-        team_id: 1
+        teamId: 1
       },
       2: {
         id: 2,
-        team_id: 1
+        teamId: 1
       }
     },
     TeamUser: {  //team_memberships table
