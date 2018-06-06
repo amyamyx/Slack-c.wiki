@@ -76,7 +76,7 @@
       1: [3,4],
       2: [8,9,10,11],
     },
-    Messages: {
+    messages: {
       1: {
         id: 1,
         senderId: 4,
