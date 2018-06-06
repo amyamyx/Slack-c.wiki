@@ -104,7 +104,7 @@ After logging in, users will be directed to # general channel.
 * `ChannelFormContainer` + `ChannelForm`
 * Routes: `/#/channels/new`
 
-![ChannelForm](https://image.ibb.co/ivuG2o/Screen_Shot_2018_06_05_at_1_17_11_PM.png)
+![ChannelForm](https://image.ibb.co/mDsmJT/Screen_Shot_2018_06_05_at_5_14_08_PM.png)
 
 ***
 
