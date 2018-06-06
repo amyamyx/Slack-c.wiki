@@ -1,6 +1,6 @@
 ```javascript
 {
-  entities: {
+((*  entities*)): {
     teams: {
       1: {
         id: 1,
@@ -91,8 +91,8 @@
        2: "imguser2"
       },
       teams: {
-        1: 'imgteam1",
-        2: 'imgteam2"
+        1: "imgteam1",
+        2: "imgteam2"
       }
     }
   },
