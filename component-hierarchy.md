@@ -130,7 +130,7 @@ After logging in, users will be directed to # general channel.
 
 ## Search Existing or Create New Direct Conversations
 List existing conversations and all other members within the team to create a new conversation
-* `BrowseDirect`
+* `BrowseDirects`
 * Route: `/#/directs/new`
 * State: `directs`
 * Components:
@@ -145,4 +145,4 @@ List existing conversations and all other members within the team to create a ne
          * `TeamMemberIndexItem`
             * State: `teamMembers[:id]`
 
-![search DM](https://image.ibb.co/i4qHQ8/Screen_Shot_2018_06_05_at_2_49_06_PM.png)
+![search DM](https://image.ibb.co/juEEoT/Screen_Shot_2018_06_05_at_5_24_35_PM.png)
