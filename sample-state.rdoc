@@ -5,11 +5,14 @@
       1: {
         id: 1,
         name: "Marketing",
+        img_url: "imgbb/team1logo",
         channelIds: [1,2,3]
+
       },
       2: {
         id: 2,
         name: "IT",
+        img_url: "imgbb/team2logo",
         channelIds: [4,5,6]
       }
     },
@@ -83,16 +86,8 @@
     users: {
       1: {
         id: 1,
-        username: "happyface1"
-      }
-    images: {
-      users: {
-       1: "imguser1",
-       2: "imguser2"
-      },
-      teams: {
-        1: "imgteam1",
-        2: "imgteam2"
+        username: "happyface1",
+        img_url: "imgbb/user1logo",
       }
     }
   },
