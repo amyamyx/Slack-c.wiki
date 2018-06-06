@@ -24,6 +24,7 @@
         name: "general",
         creator_id: 2,
         team_id: 1,
+        public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       2: {
@@ -31,6 +32,7 @@
         name: "creative",
         creator_id: 2,
         team_id: 1,
+        public: true,
         purpose: "ads production"
       },
       4: {
@@ -38,6 +40,7 @@
         name: "general",
         creator_id: 3,
         team_id: 2,
+        public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       6: {
@@ -45,6 +48,7 @@
         name: "bugs",
         creator_id: 3,
         team_id: 2,
+        public: false,
         purpose: "Report bugs in this channel. Multiple heads are better than one."
     
       },
@@ -76,16 +80,24 @@
         6: [1,2,3,9,10,11]]
       },
       directs: {
-        1: [2,4],
-        2: [5,6,7,8]
+        1: [2,4], //personal DM
+        2: [5,6,7,8] //multi-personal DM
       }
     },
-    messages: {
+    channelMessages: {
+      1: [1,2,6,7],
+      2: [5,12],
+      //...
+    },
+    directMessages: {
+      1: [3, 4],
+      2: [8, 9, 10, 11],
+      //...
+    },
+    Messages: {
       1: {
         id: 1,
         sender_id: 4,
-        chatroom_type: "channel",
-        chatroom_id: 6,
         content: "Bugs everywhere. HELP!"
       },
         //...
@@ -102,6 +114,8 @@
       //...
     }
     images: {
+      users: {
+      }
     }
   },
   ui: {
