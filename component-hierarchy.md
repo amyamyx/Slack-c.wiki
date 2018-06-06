@@ -14,12 +14,12 @@
 
 Users will be directed to WelcomePage if not logged in.
 
-Routes: `/#/home`
-Components:
-* `NavbarContainer`
-* `BodyContainer`
-* `Footer`
-  * `FooterNavbar` + `FooterTerms`
+* Routes: `/#/home`
+* Components:
+   * `NavbarContainer`
+   * `BodyContainer`
+   * `Footer`
+     * `FooterNavbar` + `FooterTerms`
 
 ![](https://image.ibb.co/i6jDXo/Screen_Shot_2018_06_05_at_3_18_59_PM.png)
 
