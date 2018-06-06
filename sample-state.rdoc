@@ -87,8 +87,10 @@
       }
     images: {
       users: {
-       1: {
-       } 
+       1: "imguser1",
+       2: "imguser2"
+      },
+      teams: {
       }
     }
   },
