@@ -8,7 +8,6 @@
 * `directs`
 * `direct_memberships` (joint table)
 * `messages` (polymorphic)
-* `stars` (polymorphic) 
 
 ***
 
@@ -16,15 +15,12 @@
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
 `id` | integer | not null, primary key
-`email` | string | not null, indexed, unique
-`full_name` | string | not null
-`display_name` | string | 
+`username` | string | not null, indexed, unique
 `session_token` | string | not null, indexed, unique
 `password_digest` | string | not null
-`role` | string | 
 `img_url` | string | 
 
-* index on `email`, `unique: true`
+* index on `usename`, `unique: true`
 * index on `session_token`, `unique: true`
 
 ## `teams`
@@ -32,9 +28,10 @@
 | ---------------- | ---------------- | ---------------- |
 `id` | integer | not null, primary key
 `name` | string | not null, unique true
+`img_url | string |
 
 ## `team_memberships`
-The joint table of teams and users
+The joint table of `teams` and `users`
 
 | Column           | Data Type        | Details          |  
 | ---------------- | ---------------- | ---------------- |
@@ -62,7 +59,7 @@ The joint table of teams and users
 * index on `team_id`
 
 ## `channel_membership`
- The joint table of channels and users
+ The joint table of `channels` and `users`
 
 | Column           | Data Type          | Details          |  
 | ---------------- | ------------------ | ---------------- |
@@ -86,7 +83,7 @@ Equivalent to direct messages in the real Slack. Named to avoid confusion with `
 * index on `team_id`
 
 ## `direct_memberships`
-The joint table of direct_chats and users
+The joint table of `directs` and `users`
 
 | Column           | Data Type         | Details          |  
 | ---------------- | ----------------- | ---------------- |
@@ -136,24 +133,3 @@ polymorphic associations
   * `messageable_type` references `channels` or `directs`
   * `messageable_id` references `channels` or `directs`
   * `t.references :messageable, polymorphic: true, index: true`
-
-migrating a polymorphic table
-![migrating a polymorphic table](https://image.ibb.co/eW6BiT/Screen_Shot_2018_06_05_at_4_20_40_AM.png)
-
-
-
-
-[BONUS] Need to update
-## `stars`
-| Column           | Data Type        | Details          |  
-| ---------------- | ---------------- | ---------------- |
-`id` | integer | not null, primary key
-`user_id` | integer | not null, foreign_key, indexed
-`chat_type` | string | not null, inclusion of channels or directs
-`chat_id` | integer | not null, foreign_key, indexed
-* `user_id` references `users`
-* index on `[:user_id, :chat_type, :chat_id], unique: true`
-* polymorphic
-  * `chat_type` references `channels` or `directs`
-  * `chat_id` references `channels` or `directs`
-  * index on `[:chat_type, :chat_id]`
