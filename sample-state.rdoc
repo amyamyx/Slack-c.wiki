@@ -91,6 +91,8 @@
        2: "imguser2"
       },
       teams: {
+        1: 'imgteam1",
+        2: 'imgteam2"
       }
     }
   },
