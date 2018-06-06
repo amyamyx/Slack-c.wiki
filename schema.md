@@ -93,6 +93,7 @@ The joint table of direct_chats and users
 `id` | integer | not null, primary key
 `user_id` | integer | not null, foreign key, indexed
 `direct_id` | integer | not null, foreign key, indexed
+`visable` | boolean | not null, default true
 
 * `user_id` references `users`
 * `direct_id` references `directs`
