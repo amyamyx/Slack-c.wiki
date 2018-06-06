@@ -52,67 +52,78 @@
         team_id: 1
       }
     },
-    TeamUser: {
+    TeamUser: {  //team_memberships table
       1: {
+        id: 1,
         teamId: 3,
         userId: 2
       },
       2: {
+        id: 2,
         teamId: 1,
         userId: 1
       },
       3: {
-      teamId: 2,
-      userId: 1
+        id: 3
+        teamId: 2,
+        userId: 1
       }
     },
-    channelUser: {
+    channelUser: {  //channel_memberships table
       1: {
+        id: 1,
         channelId: 2,
         userId: 1
       },
       2: {
+        id: 2,
         channelId: 2,
         userId: 4
       }
     },
-    directUser: {
+    directUser: {  //direct_memberships table
       1: {
+        id: 1,
         directId: 3,
         userId: 5
       },
       2: {
+        id: 2,
         directId: 1,
         userId: 1
       }
     },
     channelMessageSender: {
       1: {  //messageId
+        id: 1,
         channelId: 2,
         senderId: 1
       },
       2: {
+        id: 2,
         channelId: 2,
         senderId: 4
       }
     },
     directMessage: {
       4: { //messageId (non-duplicated with channelMessage)
+        id: 4
         directId: 3,
         senderId: 5
       },
       7: {
+        id: 7,
         directId: 1,
         senderId: 1
       }
     },
     messages: {
       1: {
-        messageId: 1,
+        id: 1,
         content: "Bugs everywhere. HELP!"
       },
       2: {
-        messageId: 2,
+        id: 2,
         content: "I can help you."
       }
     },
@@ -126,9 +137,6 @@
   },
   ui: {
     loading: true/false,
-    visibility: {
-       button: true/false
-    }
   },
   errors: {
     login: ["Invalid email/password combination"]
