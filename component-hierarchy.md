@@ -75,7 +75,7 @@ After logging in, users will be directed to # general channel.
 ***
 
 ## Chatbox
-* `ChatboxContainer`
+* `ChatboxContainer` + `Chatbox`
 * Routes: `/#/channels/:channelId` and `/#/directs/:directId`
 * State: `channels[:id]`, `directs[:id]`, `channelMembers`, `directMembers`
 * Components:
