@@ -5,23 +5,17 @@
       1: {
         id: 1,
         name: "Marketing",
-        channel_ids: [1,2,3],
-        direct_ids: [1,2,3,4],
-        team_member_ids; [1,2,3,4,5,6,7,8]
+        channel_ids: [1,2,3]
       },
       2: {
         id: 2,
         name: "IT",
-        channel_ids: [4,5,6],
-        direct_ids: [5,6,7,8],
-        team_member_ids; [1,2,3,9,10,11]
+        channel_ids: [4,5,6]
       },
       3: {
         id: 3,
         name: "C-suites",
-        channel_ids: [7],
-        direct_ids: [9,10,11],
-        team_member_ids; [1,2,3]
+        channel_ids: [7]
       }
     },
     channels: {
@@ -30,47 +24,61 @@
         name: "general",
         creator_id: 2,
         team_id: 1,
-        purpose: "For workspace-wide communication and announcements. All members are in this channel.",
-        channel_members: [1,2,3,4,5,6,7,8]
+        purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       2: {
         id: 2,
         name: "creative",
         creator_id: 2,
         team_id: 1,
-        purpose: "ads production",
-        channel_members: [2,4,5,6]
+        purpose: "ads production"
       },
       4: {
         id: 5,
         name: "general",
         creator_id: 3,
         team_id: 2,
-        purpose: "For workspace-wide communication and announcements. All members are in this channel.",
-        channel_members: [1,2,3,9,10,11]
+        purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       6: {
         id: 6,
         name: "bugs",
         creator_id: 3,
         team_id: 2,
-        purpose: "Report bugs in this channel. Multiple heads are better than one.",
-        channel_members: [1,2,3,9,10,11]
+        purpose: "Report bugs in this channel. Multiple heads are better than one."
+    
       },
         //...
     },
     directs: {
       1: {
         id: 1,
-        team_id: 1,
-        direct_memeber_ids: [2,4]
+        team_id: 1
       },
       2: {
         id: 2,
-        team_id: 1,
-        direct_memeber_ids: [5,6,7,8]
+        team_id: 1
       },
         //...
+    },
+    members: {
+      teams: {
+        1: [1,2,3,4,5,6,7,8],
+        2: [1,2,3,9,10,11],
+        3: [1,2,3]
+      },
+      channels: {
+        1: [1,2,3,4,5,6,7,8],
+        2: [2,4,5,6],
+        3: [],
+        4: [1,2,3,9,10,11],
+        5: [],
+        6: [1,2,3,9,10,11]]
+      },
+      directs: {
+        1: [2,4],
+        2: [5,6,7,8]
+      }
     },
     messages: {
       1: {
@@ -81,6 +89,19 @@
         content: "Bugs everywhere. HELP!"
       },
         //...
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "happyface1"
+      },
+      2: {
+        id: 2,
+        username: "hongkong3345677"
+      },
+      //...
+    }
+    images: {
     }
   },
   ui: {
