@@ -5,36 +5,36 @@
       1: {
         id: 1,
         name: "Marketing",
-        channel_ids: [1,2,3]
+        channelIds: [1,2,3]
       },
       2: {
         id: 2,
         name: "IT",
-        channel_ids: [4,5,6]
+        channelIds: [4,5,6]
       }
     },
     channels: {
       1: {
         id: 1,
         name: "general",
-        creator_id: 2,
-        team_id: 1,
+        creatorId: 2,
+        teamId: 1,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       4: {
         id: 5,
         name: "general",
-        creator_id: 3,
-        team_id: 2,
+        creatorId: 3,
+        teamId: 2,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
       },
       6: {
         id: 6,
         name: "bugs",
-        creator_id: 3,
-        team_id: 2,
+        creatorId: 3,
+        teamId: 2,
         public: false,
         purpose: "Report bugs in this channel. Multiple heads are better than one."
     
@@ -43,11 +43,11 @@
     directs: {
       1: {
         id: 1,
-        team_id: 1
+        teamId: 1
       },
       2: {
         id: 2,
-        team_id: 1
+        teamId: 1
       }
     },
     members: {
@@ -76,7 +76,7 @@
     Messages: {
       1: {
         id: 1,
-        sender_id: 4,
+        senderId: 4,
         content: "Bugs everywhere. HELP!"
       }
     },
