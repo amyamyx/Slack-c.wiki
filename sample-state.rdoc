@@ -11,11 +11,6 @@
         id: 2,
         name: "IT",
         channel_ids: [4,5,6]
-      },
-      3: {
-        id: 3,
-        name: "C-suites",
-        channel_ids: [7]
       }
     },
     channels: {
@@ -26,14 +21,6 @@
         team_id: 1,
         public: true,
         purpose: "For workspace-wide communication and announcements. All members are in this channel."
-      },
-      2: {
-        id: 2,
-        name: "creative",
-        creator_id: 2,
-        team_id: 1,
-        public: true,
-        purpose: "ads production"
       },
       4: {
         id: 5,
@@ -51,8 +38,7 @@
         public: false,
         purpose: "Report bugs in this channel. Multiple heads are better than one."
     
-      },
-        //...
+      }
     },
     directs: {
       1: {
@@ -62,8 +48,7 @@
       2: {
         id: 2,
         team_id: 1
-      },
-        //...
+      }
     },
     members: {
       teams: {
@@ -74,10 +59,6 @@
       channels: {
         1: [1,2,3,4,5,6,7,8],
         2: [2,4,5,6],
-        3: [],
-        4: [1,2,3,9,10,11],
-        5: [],
-        6: [1,2,3,9,10,11]]
       },
       directs: {
         1: [2,4], //personal DM
@@ -87,34 +68,27 @@
     channelMessages: {
       1: [1,2,6,7],
       2: [5,12],
-      //...
     },
     directMessages: {
-      1: [3, 4],
-      2: [8, 9, 10, 11],
-      //...
+      1: [3,4],
+      2: [8,9,10,11],
     },
     Messages: {
       1: {
         id: 1,
         sender_id: 4,
         content: "Bugs everywhere. HELP!"
-      },
-        //...
+      }
     },
     users: {
       1: {
         id: 1,
         username: "happyface1"
-      },
-      2: {
-        id: 2,
-        username: "hongkong3345677"
-      },
-      //...
-    }
+      }
     images: {
       users: {
+       1: {
+       } 
       }
     }
   },
