@@ -124,7 +124,7 @@ After logging in, users will be directed to # general channel.
          * `JoinedIndexItem`
             * State: `channels[:id]`
    
-![Browse channels](https://image.ibb.co/cyWhQ8/Screen_Shot_2018_06_05_at_2_16_23_PM.png)
+![Browse channels](https://image.ibb.co/hGX8Xo/Screen_Shot_2018_06_05_at_5_18_35_PM.png)
 
 ***
 
