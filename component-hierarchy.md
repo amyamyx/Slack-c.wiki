@@ -109,7 +109,7 @@ After logging in, users will be directed to # general channel.
 ***
 
 ## Browse and Join Channels
-* `BrowseChannel`
+* `BrowseChannels`
 * Route: `/#/channels`
 * State: `channels`
 * Components:
