@@ -38,7 +38,7 @@ Users will be directed to WelcomePage if not logged in.
 
 After logging in, users will be directed to # general channel. 
 
-* Route: `/#/channels/:channelId`
+* Route: `/#/`
 * Components:
     * `SidebarContainer`
     * `ChatBoxContainer`
@@ -76,7 +76,6 @@ After logging in, users will be directed to # general channel.
 
 ## Chatbox
 * `ChatboxContainer` + `Chatbox`
-* Routes: `/#/channels/:channelId` and `/#/directs/:directId`
 * State: `channels[:id]`, `directs[:id]`, `channelMembers`, `directMembers`
 * Components:
    * `ChatboxHeader`
@@ -138,7 +137,7 @@ List existing conversations and all other members within the team to create a ne
       * State: `directs`
       * Compoents: 
          * `ExistingDirectIndexItem`
-            * State: `directs[:id]
+            * State: `directs[:id]`
    * `TeamMemberIndexContainer` + `TeamMemberIndex`
       * State: `teamMembers`
       * Components:
