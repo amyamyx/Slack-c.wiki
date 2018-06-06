@@ -63,8 +63,7 @@ After logging in, users will be directed to # general channel.
      * State: `channels`
      * Components:
         * `ChannelIndexItem`
-           * State: `channels[:id]` (retrieving channel's name)
-
+           * State: `channels[:id]`
   * `DirectIndexContainer` + `DirectIndex`
      * State: `directs`
      * Components:
