@@ -87,10 +87,10 @@ After logging in, users will be directed to # general channel.
             * State: `channelMessages[:id]` or `directMessages[:id]`
    * `MessageForm`
    * `MemberIndexContainer` + `MemberIndex`
-      * State: `ChannelMembers`, `directMembers`
+      * State: `ChannelMembers` or `directMembers`
       * Components:
          * `MemberIndexItem`
-            * State: `ChannelMembers[:id]`, `directMembers[:id]`
+            * State: `ChannelMembers[:id]` or `directMembers[:id]`
 
 ![ChatboxContainer](https://image.ibb.co/fz11F8/Screen_Shot_2018_06_04_at_2_19_20_AM.png)
 
