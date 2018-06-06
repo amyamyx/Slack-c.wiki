@@ -1,6 +1,6 @@
 ```javascript
 {
-((*  entities*)): {
+  entities: {
     teams: {
       1: {
         id: 1,
