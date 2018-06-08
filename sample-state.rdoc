@@ -93,7 +93,7 @@
         userId: 1
       }
     },
-    channelMessageSender: {
+    channelMessage: {
       1: {  //messageId
         id: 1,
         channelId: 2,
