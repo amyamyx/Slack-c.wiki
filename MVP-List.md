@@ -12,25 +12,25 @@ Slack-c, a Slack clone project, is a messaging application for effective team co
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Channels (06/11/2018, 1.5 days)
-* Users can create channel
+* Users can create channels
 * Users can view a list of channels
 * Users can update channel information if they are creators
+* Users can delete a channel if they are creators
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Direct messages (06/13/2018, 1.5 days)
 * Users can create direct messages
-* Users can delete a DM chatroom.
-[todo] add complete CRUD cycle
-
+* Users can remove a DM chatroom from their DM list on the sidebar (But data still exists)
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Team (06/15/2018, 1.5 days)
-[todo]
-add description
+(This feature is equivalent to Workspaces in real Slack.)
+* Users can create a team
+* Users can join an existing team
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
